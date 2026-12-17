@@ -106,3 +106,8 @@ Brand Names : https://app.ankihub.net/decks/c517d221-5cf4-42fa-b9d3-0c261db54dfb
 // end of anking
 ---
 how about building an AI agent that fetch moroccan generique medicament (https://ammps.sante.gov.ma/callpages/RMMG) and build a anki deck and auto update it every 3 months
+
+Urgences & Soins Intensifs :
+  + Cathéters veineux (VVP, Osmosis) : https://github.com/achma-learning/anki-decks/raw/refs/heads/main/vvp/catheters_osmosis_v6.apkg
+  + Urgences Pédiatriques (.colpkg) : https://drive.google.com/file/d/1zXRWYMWFTy02uooirFxOnZDRpRpVYyTz/view
+  + Glossary of EMS Terms & Abbreviations : https://github.com/achma-learning/anki-decks/raw/refs/heads/main/anki-decks-backups/EMS_Glossary_Terms_Abbreviations.apkg
