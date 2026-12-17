@@ -40,6 +40,8 @@ _Last synced: 2026-06-12 @ 478b72c_
 - `chest x-ray by Dr HOURI/` — Chest X-ray radiology deck + PDFs.
 - `rx thoax-tubercolose/` — TB radiology deck (24 MB).
 - `anki-decks-backups/` — Older/backup copies of various decks. `rmmg/v2-RMMG_Maroc_2026.apkg` is a 2-byte placeholder — don't link to it.
+- `ems-glossary/` — Source CSVs + `build_deck.py` (genanki) for the EMS Glossary deck; output goes to `anki-decks-backups/EMS_Glossary_Terms_Abbreviations.apkg`. Edit the CSVs, re-run the script — note GUIDs are stable so re-imports update cards.
+- `vvp/` — Peripheral IV catheter deck (Osmosis) + gauge photos.
 - `pharmaco/` — Reference PDFs for pharmacology (WHO INN nomenclature, DCI glossary, etc.).
 
 ---
@@ -70,9 +72,9 @@ _Last synced: 2026-06-12 @ 478b72c_
 
 ## 7. Current State
 
-- **Last shipped:** Refactored `index.html` to a data-driven structure (all deck data in a `STORE` JS constant, rendering auto-generated). Added RMMG v4 (~2k cards), dictionnaire pharmacologique PDF, MSF essential medicines guide, and updated AMMPS source URL to `ammps.gov.ma`.
+- **Last shipped:** "Urgences & Soins Intensifs" section (id kept as `soins-intensifs`) with VVP catheters, Urgences Pédiatriques (.colpkg on Drive) and the EMS Glossary deck. Before that: refactored `index.html` to a data-driven structure (all deck data in a `STORE` JS constant, rendering auto-generated). Added RMMG v4 (~2k cards), dictionnaire pharmacologique PDF, MSF essential medicines guide, and updated AMMPS source URL to `ammps.gov.ma`.
 - **Working on now:** Making the site easy to maintain with AI agents — done via the `STORE` data approach.
-- **Next up:** Add VVP catheters section (deck already exists at `vvp/catheters_osmosis_v6.apkg`); auto-update RMMG deck from AMMPS scraper (`RMMG-AMMPS/userscript-scrap-ammps.js`).
+- **Next up:** Auto-update RMMG deck from AMMPS scraper (`RMMG-AMMPS/userscript-scrap-ammps.js`); CERF "livre rouge" imaging deck, one appareil at a time (issues #17/#18).
 
 ---
 

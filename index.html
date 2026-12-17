@@ -526,13 +526,59 @@ const STORE = [
     ]
   },
 
-  // ── Kit Soins Intensifs ──────────────────────────────────────────────────
+  // ── Urgences & Soins Intensifs ───────────────────────────────────────────
   {
     id: "soins-intensifs",
-    navLabel: "Soins Intensifs",
-    title: "🚨 Kit Soins Intensifs",
+    navLabel: "Urgences",
+    title: "🚨 Urgences &amp; Soins Intensifs",
     layout: "cards",
     items: [
+      {
+        banner: "💉",
+        bg: "linear-gradient(135deg, #3a2a10, #281a05)",
+        title: "Cathéters Veineux (VVP)",
+        titleNote: " by Osmosis",
+        desc: "15 cartes : couleur, gauge (14G → 26G) et débit de chaque cathéter veineux périphérique, avec photo de chaque calibre.",
+        badges: [
+          { label: "Urgences", color: "red" },
+          { label: "Gestes", color: "orange" }
+        ],
+        buttons: [
+          { label: "⬇ Download .apkg", href: "https://github.com/achma-learning/anki-decks/raw/refs/heads/main/vvp/catheters_osmosis_v6.apkg", cls: "btn-orange" },
+          { label: "Source", href: "https://www.instagram.com/p/B79QNQKHsLT", cls: "btn-backup" }
+        ]
+      },
+      {
+        banner: "🧒",
+        bg: "linear-gradient(135deg, #10303a, #05202a)",
+        title: "Urgences Pédiatriques",
+        desc: "Collection Anki (.colpkg) dédiée aux urgences pédiatriques. Attention : un .colpkg remplace toute la collection à l'import — sauvegardez la vôtre avant.",
+        badges: [
+          { label: "Pédiatrie", color: "teal" },
+          { label: "Urgences", color: "red" },
+          { label: ".colpkg", color: "yellow" }
+        ],
+        buttons: [
+          { label: "☁ Drive", href: "https://drive.google.com/file/d/1zXRWYMWFTy02uooirFxOnZDRpRpVYyTz/view", cls: "btn-teal" }
+        ]
+      },
+      {
+        banner: "🚑",
+        bg: "linear-gradient(135deg, #3a1020, #280514)",
+        title: "Glossary of EMS Terms &amp; Abbreviations",
+        desc: "4 219 cartes en 2 sous-decks : glossaire EMS de r/NewToEMS (243, corrigé) + abréviations médicales anglaises de imantsm/medical_abbreviations (3 976, sens multiples regroupés).",
+        badges: [
+          { label: "EMS", color: "red" },
+          { label: "Abréviations", color: "blue" },
+          { label: "English", color: "purple" }
+        ],
+        buttons: [
+          { label: "⬇ Download .apkg", href: "https://github.com/achma-learning/anki-decks/raw/refs/heads/main/anki-decks-backups/EMS_Glossary_Terms_Abbreviations.apkg", cls: "btn-red" },
+          { label: "CSV + script", href: "https://github.com/achma-learning/anki-decks/tree/main/ems-glossary", cls: "btn-backup" },
+          { label: "Source EMS", href: "https://old.reddit.com/r/NewToEMS/wiki/terms", cls: "btn-backup" },
+          { label: "Source abbrev.", href: "https://github.com/imantsm/medical_abbreviations", cls: "btn-backup" }
+        ]
+      },
       {
         banner: "🏥",
         bg: "linear-gradient(135deg, #3a1a1a, #280d0d)",
